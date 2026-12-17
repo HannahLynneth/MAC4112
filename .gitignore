@@ -1,1 +1,7 @@
+#Ignore data directories
 data/
+
+#Ignore Python environment and cache
+.vscode/
+__pycache__/
+
